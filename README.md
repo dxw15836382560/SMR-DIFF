@@ -67,7 +67,9 @@ $$z_{t}^{out} = \mathcal{D}_{\theta}^{SA,NCA}(z_{t}^{mix}, t, \tau_{\theta}(c_{\
 
 * Ablation Studies.
  <img width="1380" height="432" alt="image" src="https://github.com/user-attachments/assets/18d892da-ca72-42be-843d-9957522791da" />
-
+* Ablation Study of the Three Sequential Stages in the MGSM Core Module
+MGSM consists of three sequential stages, not three independent or parallel branches. At each denoising timestep, Stage 1 produces a denoised reference latent that is passed to Stage 2 through the first spatial mixing operation. Stage 2 generates a text-guided latent, which is then passed to Stage 3 through the second spatial mixing operation for null-text refinement. The schematic is relatively large because it shows this full sequence and the information passed between stages. In our ablation study, removing a stage also changes the inputs available to subsequent stages: removing Stage 1 disables the first spatial mix; removing Stage 2 disables both spatial mixes and passes the Stage 1 output directly to Stage 3; and removing Stage 3 disables the second spatial mix and passes the Stage 2 output directly to the shared final denoising segment.
+<img width="850" height="687" alt="image" src="https://github.com/user-attachments/assets/3b5852b3-81a2-4673-a5a9-2f25d2c8f158" />
 
 ## Inference
 
