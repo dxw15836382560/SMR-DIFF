@@ -74,6 +74,11 @@ MGSM consists of three sequential stages, not three independent or parallel bran
 
 <img width="643" height="513" alt="image" src="https://github.com/user-attachments/assets/495a9cea-81d1-4480-8d24-687b7d7adf2c" />
 
+Three-stage ablation study. MGSM consists of three sequential stages: (1) null-text reference denoising, (2) text-guided global spatial denoising, and (3) null-text mask-driven refinement. “w/o Stage i” means that Stage i is removed, while the remaining stages run in their original order. These stages form a sequential pipeline, rather than three independent branches. Spatial mixing is retained wherever the two stages it connects are present. “All stages” denotes the complete three-stage method. All rows are evaluated on the same images and prompts using the same metric settings.
+
+<img width="642" height="150" alt="image" src="https://github.com/user-attachments/assets/0b1da603-c0a0-4ae1-9e13-21b6a57e39cd" />
+
+
 
 ## Inference
 
