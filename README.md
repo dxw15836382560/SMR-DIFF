@@ -65,7 +65,7 @@ $$z_{t}^{out} = \mathcal{D}_{\theta}^{SA,NCA}(z_{t}^{mix}, t, \tau_{\theta}(c_{\
 
 * Model Complexity and Computational Overhead
 
-<img width="355" height="126" alt="image" src="https://github.com/user-attachments/assets/539e0070-dac1-4a38-9f3b-ba372ee4e404" />
+<img width="991" height="215" alt="image" src="https://github.com/user-attachments/assets/c1b0dd6d-539f-49b5-ac85-abac69df09b2" />
 
 
 * Ablation Studies.
