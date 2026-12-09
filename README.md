@@ -61,7 +61,8 @@ $$z_{t}^{out} = \mathcal{D}_{\theta}^{SA,NCA}(z_{t}^{mix}, t, \tau_{\theta}(c_{\
 
 
 
-<img width="558" height="155" alt="image" src="https://github.com/user-attachments/assets/179f95ef-cec6-46b9-827e-5491ca57860f" />
+<img width="848" height="210" alt="image" src="https://github.com/user-attachments/assets/0f9ce2bb-c1bc-43ed-9e5e-880bd751fdb6" />
+
 
 
 
