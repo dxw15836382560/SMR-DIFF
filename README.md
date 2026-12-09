@@ -83,10 +83,13 @@ Three-stage ablation study. MGSM consists of three sequential stages: (1) null-t
 
 Analysis of SSIM and LPIPS Weights.We evaluate nine weight combinations on the same 50 images. PSNR, MSE, LPIPS, CLIP, and HPS v2 remain stable across all settings. The model consistently produces visually coherent restorations that align with the text prompts, demonstrating robust performance across the tested parameter combinations.
 
+Some weights in Eq. (5) adapt to the current loss. Adjusting them mainly changes the strength of local optimization guidance, while the main restoration process is carried out through diffusion-based noising, progressive denoising, and spatial information mixing between stages. To examine these terms, we keep the data, random seeds, sampling procedure, and all other settings fixed, remove one direct loss term at a time, and do not retune the remaining parameters for each ablation. The small variation in metrics across the ablations indicates that the model maintains stable restoration performance under these settings.
+
 * Hyperparameter Ablation Study
 
 <img width="592" height="268" alt="image" src="https://github.com/user-attachments/assets/c922bf3b-e7cc-47cb-b208-abecff7a06c6" />
 
+<img width="600" height="103" alt="image" src="https://github.com/user-attachments/assets/286a0e6a-6333-4396-935e-7fb298280d25" />
 
 ## Inference
 
