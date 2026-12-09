@@ -79,6 +79,13 @@ Three-stage ablation study. MGSM consists of three sequential stages: (1) null-t
 
 <img width="642" height="150" alt="image" src="https://github.com/user-attachments/assets/0b1da603-c0a0-4ae1-9e13-21b6a57e39cd" />
 
+* Hyperparameter Sensitivity Analysis
+
+Sensitivity to SSIM and LPIPS weights.** We evaluate each of the nine combinations of \(\lambda_s,\lambda_p\in\{0.3,0.4,0.5\}\) on the same 50 images. Performance varies only slightly across these settings: PSNR ranges from 23.65 to 23.78, MSE from 4.96 to 5.09, LPIPS from 23.01 to 23.35, CLIP from 32.08 to 32.17, and HPS v2 from 27.41 to 27.51. No setting consistently leads across all metrics. This indicates that the method maintains stable image quality and text alignment and is relatively insensitive to these two weights within the evaluated range.
+
+* Hyperparameter Ablation Study
+
+<img width="592" height="268" alt="image" src="https://github.com/user-attachments/assets/c922bf3b-e7cc-47cb-b208-abecff7a06c6" />
 
 
 ## Inference
